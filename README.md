@@ -1,1 +1,7 @@
-# Atividade01mob2026
+# Site Dolar
+Aplicativo simples para ver a cotação atual do dolar.
+
+## Tecnologias
+- HTML
+- CSS
+- JavaScript
